@@ -39,7 +39,6 @@ assets/             Bilder
 | `logo-monogramm.*` | daraus freigestellt, Kopfzeile |
 | `logo-hairmind.*` | daraus freigestellt, Fußzeile |
 | `favicon-32.png`, `apple-touch-icon.png`, `og-image.jpg` | aus dem Logo erzeugt |
-| `salon-innen.jpg` | Original-Salonfoto (nur 194 × 323 px); nicht eingebunden, Personen erkennbar, siehe `CONTENT-TODO.md` |
 | `instagram-qr.jpg` | Foto des Instagram-Aufstellers; nicht eingebunden, weil unscharf und auf dem Handy nutzlos. Instagram wird verlinkt. |
 | `quelle-google-bewertungen.jpg`, `quelle-oeffnungszeiten.jpg` | Belege für Rezensionen und Öffnungszeiten; nicht eingebunden |
 

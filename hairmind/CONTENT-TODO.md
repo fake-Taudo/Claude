@@ -23,7 +23,6 @@ grep -rn "\[\[INHALT:" --include=*.html --include=*.xml --include=*.txt .
 
 - [ ] `[[INHALT: Marke der Pflegeprodukte]]` (Abschnitt „Der Salon“).
 - [ ] `[[INHALT: Salonfoto 1, Querformat]]` und `[[INHALT: Salonfoto 2, Hochformat]]`: echte Salonfotos, lange Kante mindestens 1600 px. Am besten ohne erkennbare Personen.
-- [ ] **Einwilligung nötig oder Datei löschen:** `assets/salon-innen.jpg` wird auf der Seite nicht mehr gezeigt, liegt aber noch im Ordner und wäre nach dem Hochladen über die direkte Adresse abrufbar. Darauf sind Personen erkennbar (ein Friseur und eine Kundin). Vor dem Livegang die Datei löschen oder eine schriftliche Einwilligung beider Personen einholen.
 
 ## Kontakt und Formular
 
