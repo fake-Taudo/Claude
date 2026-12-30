@@ -79,6 +79,9 @@
 }
 
 html {
+  /* Fläche hinter der Seite: sichtbar, wenn man auf dem iPhone über den Rand
+     hinaus scrollt. Schwarz wie Kopf- und Fußzeile, der helle Grund liegt auf body. */
+  background: var(--c-black);
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
   scroll-padding-top: calc(var(--header-h) + 1.5rem);
