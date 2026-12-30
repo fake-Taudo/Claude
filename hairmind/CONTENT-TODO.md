@@ -22,9 +22,8 @@ grep -rn "\[\[INHALT:" --include=*.html --include=*.xml --include=*.txt .
 ## Salon und Bilder
 
 - [ ] `[[INHALT: Marke der Pflegeprodukte]]` (Abschnitt „Der Salon“).
-- [ ] `[[INHALT: Salonfoto 2, Querformat]]` und `[[INHALT: Salonfoto 3, Hochformat]]`: echte Salonfotos, lange Kante mindestens 1600 px. Am besten ohne erkennbare Personen.
-- [ ] **Einwilligung nötig:** Auf dem Salonfoto im Startbereich (`assets/salon-innen.jpg` und Varianten `salon-innen-hero.*`) sind Personen erkennbar (ein Friseur und eine Kundin). Vor der Veröffentlichung eine schriftliche Einwilligung beider Personen einholen oder das Foto ersetzen.
-- [ ] **Startfoto in besserer Auflösung:** `assets/salon-innen.jpg` hat nur 194 × 323 px und wirkt groß dargestellt unscharf. Bitte das Originalfoto liefern (mindestens 1200 × 1500 px). Die Varianten werden dann neu erzeugt (siehe README).
+- [ ] `[[INHALT: Salonfoto 1, Querformat]]` und `[[INHALT: Salonfoto 2, Hochformat]]`: echte Salonfotos, lange Kante mindestens 1600 px. Am besten ohne erkennbare Personen.
+- [ ] **Einwilligung nötig oder Datei löschen:** `assets/salon-innen.jpg` wird auf der Seite nicht mehr gezeigt, liegt aber noch im Ordner und wäre nach dem Hochladen über die direkte Adresse abrufbar. Darauf sind Personen erkennbar (ein Friseur und eine Kundin). Vor dem Livegang die Datei löschen oder eine schriftliche Einwilligung beider Personen einholen.
 
 ## Kontakt und Formular
 

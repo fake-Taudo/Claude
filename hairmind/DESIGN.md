@@ -84,7 +84,7 @@ icons: { set: "keine" }
 - Display: Bodoni Moda 500 mit optischer Größe – weil das Logo eine Didone ist; bei großen Größen werden die Haarstriche fein wie im Logo.
 - Text: Archivo 400–600 – sachlich und gut lesbar auf dem Handy, Gegengewicht zur Serife.
 - Hierarchie: H1 bis 76 px zu 17 px Fließtext (≈ 4,5×).
-- Deutsch: `lang="de"`, `hyphens: auto` für Fließtext und Überschriften (nicht für Buttons, Navigation, Labels), typografische Anführungszeichen bei Zitaten per CSS, Gedankenstrich –, geschütztes Leerzeichen in `02161&nbsp;5640891`.
+- Deutsch: `lang="de"`, `hyphens: auto` für Fließtext und Überschriften (nicht für die H1 mit dem Namen „HairMind“, Buttons, Navigation, Labels), typografische Anführungszeichen bei Zitaten per CSS, Gedankenstrich –, geschütztes Leerzeichen in `02161&nbsp;5640891`.
 
 ## Layout
 - Raster: auf Desktop Überschrift links (1 Teil), Inhalt rechts (2 Teile), Inhalt höchstens 40rem breit.
@@ -97,10 +97,11 @@ icons: { set: "keine" }
 - Eingabefelder: heller Grund auf Schwarz, eckig wie die Buttons, Fehler als Rahmen plus Text, per `aria-describedby` verknüpft.
 - Auswahlfelder (Wunschtag, Wunschzeit, Leistung): antippbare Felder mit 1-px-Rahmen `#6E665C`, gewählt = heller Grund. Wunschtag zeigt die nächsten 5 Öffnungstage (erster vorgewählt) plus „Anderer Tag“ mit Kalender. Ist Samstag gewählt, ist „Nachmittag“ deaktiviert. Leistung wird nie vorgewählt.
 - Hauptbutton der Anfrage: „Wunschtermin anfragen“ mit Zusammenfassung der Auswahl in zweiter Zeile. Nie „freie Termine“ oder Verfügbarkeit andeuten.
-- Bilder: rechteckig ohne Radius, ruhige Zuschnitte (Startbild 4:5), AVIF/WebP/JPG, `width`/`height` gesetzt.
+- Bilder: rechteckig ohne Radius, ruhige Zuschnitte, AVIF/WebP/JPG, `width`/`height` gesetzt.
 - Karten: keine. Linien, Tabellen und Listen statt Kästen.
 
 ## Bilder und Icons
+- Startbereich: bewusst ohne Bild, nur Typografie. Fotos stehen im Abschnitt „Der Salon“.
 - Bildquelle: nur Fotos des Salons. Fehlende Fotos als Platzhalter, nie Stock oder KI.
 - Icons: keine.
 

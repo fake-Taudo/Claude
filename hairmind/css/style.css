@@ -163,7 +163,8 @@ th {
   -webkit-hyphens: auto;
 }
 
-/* Bedienelemente nie trennen */
+/* Bedienelemente und die H1 mit dem Namen „HairMind“ nie trennen */
+h1,
 .btn,
 .text-link,
 .site-nav,
@@ -538,14 +539,8 @@ a:hover {
   padding-block: clamp(3.5rem, 2rem + 6vw, 7rem) var(--section-space);
 }
 
-.hero__grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 3.5rem;
-}
-
 .hero__text {
-  max-width: 36rem;
+  max-width: 50rem;
 }
 
 .hero__lead {
@@ -580,34 +575,6 @@ a:hover {
 .status__state {
   color: var(--c-ink);
   font-weight: 600;
-}
-
-.hero__media {
-  margin: 0;
-}
-
-.hero__media img {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-}
-
-@media (min-width: 48rem) {
-  .hero__media {
-    max-width: 26rem;
-  }
-}
-
-@media (min-width: 60rem) {
-  .hero__grid {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 25rem);
-    align-items: center;
-    gap: 4rem;
-  }
-
-  .hero__media {
-    max-width: none;
-  }
 }
 
 /* --------------------------------------------------------------------------

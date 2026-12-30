@@ -39,18 +39,17 @@ assets/             Bilder
 | `logo-monogramm.*` | daraus freigestellt, Kopfzeile |
 | `logo-hairmind.*` | daraus freigestellt, Fußzeile |
 | `favicon-32.png`, `apple-touch-icon.png`, `og-image.jpg` | aus dem Logo erzeugt |
-| `salon-innen.jpg` | Original-Salonfoto (Quelle, nur 194 × 323 px) |
-| `salon-innen-hero.avif/.webp/.jpg` | 4:5-Zuschnitt ohne die Gläser im Vordergrund, Startbereich |
+| `salon-innen.jpg` | Original-Salonfoto (nur 194 × 323 px); nicht eingebunden, Personen erkennbar, siehe `CONTENT-TODO.md` |
 | `instagram-qr.jpg` | Foto des Instagram-Aufstellers; nicht eingebunden, weil unscharf und auf dem Handy nutzlos. Instagram wird verlinkt. |
 | `quelle-google-bewertungen.jpg`, `quelle-oeffnungszeiten.jpg` | Belege für Rezensionen und Öffnungszeiten; nicht eingebunden |
 
 Die Rezensionen stehen im Originalwortlaut, auch mit Tippfehlern. Die Namen sind gekürzt
 (Vorname bzw. Initiale und Anfangsbuchstabe des Nachnamens).
 
-Bessere Fotos austauschen: Neues Bild ablegen und in `index.html` im `<picture>` die Pfade
-sowie `width`/`height` anpassen. WebP und AVIF lassen sich z. B. mit
-[squoosh.app](https://squoosh.app) erzeugen. Bilder unterhalb des Startbereichs mit
-`loading="lazy"` einbinden.
+Salonfotos einsetzen: Bild in `assets/` ablegen und in `index.html` im Abschnitt „Der Salon“
+den Platzhalter `<figure class="todo-media …">` durch ein `<figure>` mit `<picture>` ersetzen,
+mit `width`, `height`, `alt` und `loading="lazy"`. WebP und AVIF lassen sich z. B. mit
+[squoosh.app](https://squoosh.app) erzeugen.
 
 ## Inhalte pflegen
 
