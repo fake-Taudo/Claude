@@ -80,7 +80,8 @@
 
 html {
   /* Fläche hinter der Seite: sichtbar, wenn man auf dem iPhone über den Rand
-     hinaus scrollt. Schwarz wie Kopf- und Fußzeile, der helle Grund liegt auf body. */
+     hinaus scrollt. Safari legt dafür die Farbe von body über die von html,
+     deshalb sind beide schwarz. Der helle Seitengrund liegt auf main. */
   background: var(--c-black);
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
@@ -90,7 +91,7 @@ html {
 body {
   margin: 0;
   padding-top: var(--header-h);
-  background: var(--c-paper);
+  background: var(--c-black);
   color: var(--c-ink);
   font-family: var(--font-sans);
   font-size: 1.0625rem;
@@ -98,6 +99,10 @@ body {
   line-height: 1.65;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
+}
+
+main {
+  background: var(--c-paper);
 }
 
 [hidden] {

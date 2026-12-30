@@ -98,7 +98,7 @@ icons: { set: "keine" }
 - Auswahlfelder (Wunschtag, Wunschzeit, Leistung): antippbare Felder mit 1-px-Rahmen `#6E665C`, gewählt = heller Grund. Wunschtag zeigt die nächsten 5 Öffnungstage (erster vorgewählt) plus „Anderer Tag“ mit Kalender. Ist Samstag gewählt, ist „Nachmittag“ deaktiviert. Leistung wird nie vorgewählt.
 - Hauptbutton der Anfrage: „Wunschtermin anfragen“ mit Zusammenfassung der Auswahl in zweiter Zeile. Nie „freie Termine“ oder Verfügbarkeit andeuten.
 - Bilder: rechteckig ohne Radius, ruhige Zuschnitte, AVIF/WebP/JPG, `width`/`height` gesetzt.
-- Fläche hinter der Seite (`html`): Schwarz, damit beim Überscrollen auf dem iPhone unter der Fußzeile kein heller Streifen erscheint.
+- Fläche hinter der Seite (`html` und `body`): Schwarz, der helle Grund liegt nur auf `main`, damit beim Überscrollen auf dem iPhone unter der Fußzeile kein heller Streifen erscheint.
 - Karten: keine. Linien, Tabellen und Listen statt Kästen.
 
 ## Bilder und Icons
