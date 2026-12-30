@@ -39,6 +39,7 @@ assets/             Bilder
 | `logo-monogramm.*` | daraus freigestellt, Kopfzeile |
 | `logo-hairmind.*` | daraus freigestellt, Fußzeile |
 | `favicon-32.png`, `apple-touch-icon.png`, `og-image.jpg` | aus dem Logo erzeugt |
+| `salon-innen.jpg`, `salon-innen-hero.*` | leere 1×1-Pixel-Bilder; überschreiben ein entferntes Foto, das Render sonst unter der alten Adresse weiter ausliefert. Nicht löschen, solange die Seite auf Render läuft. |
 | `instagram-qr.jpg` | Foto des Instagram-Aufstellers; nicht eingebunden, weil unscharf und auf dem Handy nutzlos. Instagram wird verlinkt. |
 | `quelle-google-bewertungen.jpg`, `quelle-oeffnungszeiten.jpg` | Belege für Rezensionen und Öffnungszeiten; nicht eingebunden |
 
